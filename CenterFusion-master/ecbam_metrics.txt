@@ -1,0 +1,5 @@
+Reading results from exp/ddd/centerfusion_ablation_only_ecbam/results_nuscenes_det_mini_val.json...
+Traceback (most recent call last):
+  File "/root/autodl-tmp/Baseline/CenterFusion-master/final_eval.py", line 21, in <module>
+    with open(RESULT_PATH) as f:
+FileNotFoundError: [Errno 2] No such file or directory: 'exp/ddd/centerfusion_ablation_only_ecbam/results_nuscenes_det_mini_val.json'

@@ -1,0 +1,5 @@
+Experiment                | mAP        | NDS       
+--------------------------------------------------
+Ablation A (Vision)       | 0.4479     | 0.4323    
+Ablation B (Radar 1)      | 0.3868     | 0.5002    
+Baseline (Radar 6)        | 0.3868     | 0.5002    

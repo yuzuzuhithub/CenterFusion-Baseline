@@ -1,0 +1,80 @@
+Starting training for centerfusion_ablation_only_ecbam with ECBAM enabled...
+fatal: not a git repository (or any parent up to mount point /root)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+Using tensorboardX
+Fix size testing.
+training chunk_sizes: [16]
+input h w: 448 800
+heads {'hm': 10, 'reg': 2, 'wh': 2, 'dep': 1, 'rot': 8, 'dim': 3, 'amodel_offset': 2, 'dep_sec': 1, 'rot_sec': 8, 'nuscenes_att': 8, 'velocity': 3}
+weights {'hm': 1, 'reg': 1, 'wh': 0.1, 'dep': 1, 'rot': 1, 'dim': 1, 'amodel_offset': 1, 'dep_sec': 1, 'rot_sec': 1, 'nuscenes_att': 1, 'velocity': 1}
+head conv {'hm': [256], 'reg': [256], 'wh': [256], 'dep': [256], 'rot': [256], 'dim': [256], 'amodel_offset': [256], 'dep_sec': [256, 256, 256], 'rot_sec': [256, 256, 256], 'nuscenes_att': [256, 256, 256], 'velocity': [256, 256, 256]}
+Namespace(task='ddd', dataset='nuscenes', test_dataset='nuscenes', exp_id='centerfusion_ablation_only_ecbam', eval=False, debug=0, no_pause=False, demo='', load_model='../models/centerfusion_e60.pth', resume=False, gpus=[0], num_workers=4, not_cuda_benchmark=False, seed=317, not_set_cuda_env=False, print_iter=0, save_all=False, vis_thresh=0.3, debugger_theme='white', run_dataset_eval=False, save_imgs=[], save_img_suffix='', skip_first=-1, save_video=False, save_framerate=30, resize_video=False, video_h=512, video_w=512, transpose_video=False, show_track_color=False, not_show_bbox=False, not_show_number=False, qualitative=False, tango_color=False, arch='dla_34', dla_node='dcn', head_conv={'hm': [256], 'reg': [256], 'wh': [256], 'dep': [256], 'rot': [256], 'dim': [256], 'amodel_offset': [256], 'dep_sec': [256, 256, 256], 'rot_sec': [256, 256, 256], 'nuscenes_att': [256, 256, 256], 'velocity': [256, 256, 256]}, num_head_conv=1, head_kernel=3, down_ratio=4, num_classes=10, num_resnet_layers=101, backbone='dla34', neck='dlaup', msra_outchannel=256, prior_bias=-4.6, input_res=800, input_h=448, input_w=800, dataset_version='', optim='adam', lr=6.25e-05, lr_step=[20], save_point=[25], num_epochs=25, batch_size=16, master_batch_size=16, num_iters=-1, val_intervals=25, trainval=False, ltrb=False, ltrb_weight=0.1, reset_hm=False, reuse_hm=False, dense_reg=1, shuffle_train=False, flip_test=False, test_scales=[1.0], nms=False, K=100, not_prefetch_test=False, fix_short=-1, keep_res=False, out_thresh=-1, depth_scale=1, save_results=False, load_results='', use_loaded_results=False, ignore_loaded_cats=[], model_output_list=False, non_block_test=False, vis_gt_bev='', kitti_split='3dop', test_focal_length=-1, not_rand_crop=False, not_max_crop=False, shift=0, scale=0, aug_rot=0, rotate=0, flip=0.5, no_color_aug=False, tracking=False, pre_hm=False, same_aug_pre=False, zero_pre_hm=False, hm_disturb=0, lost_disturb=0, fp_disturb=0, pre_thresh=-1, track_thresh=0.3, new_thresh=0.3, max_frame_dist=3, ltrb_amodal=False, ltrb_amodal_weight=0.1, public_det=False, no_pre_img=False, zero_tracking=False, hungarian=False, max_age=-1, tracking_weight=1, reg_loss='l1', hm_weight=1, off_weight=1, wh_weight=0.1, hp_weight=1, hm_hp_weight=1, amodel_offset_weight=1, dep_weight=1, dep_res_weight=1, dim_weight=1, rot_weight=1, nuscenes_att=True, nuscenes_att_weight=1, velocity=True, velocity_weight=1, custom_dataset_img_path='', custom_dataset_ann_path='', pointcloud=True, train_split='mini_train', val_split='mini_val', max_pc=1000, r_a=250, r_b=5, img_format='jpg', max_pc_dist=100.0, freeze_backbone=False, radar_sweeps=6, warm_start_weights=False, pc_z_offset=0, eval_n_plots=0, eval_render_curves=False, hm_transparency=0.7, iou_thresh=0, pillar_dims=[1.5, 0.2, 0.2], show_velocity=False, skip_cbam=False, gpus_str='0', pre_img=False, fix_res=True, pad=31, num_stacks=1, chunk_sizes=[16], root_dir='/root/autodl-tmp/Baseline/CenterFusion-master/src/lib/../..', data_dir='/root/autodl-tmp/Baseline/CenterFusion-master/src/lib/../../data', exp_dir='/root/autodl-tmp/Baseline/CenterFusion-master/src/lib/../../exp/ddd', save_dir='/root/autodl-tmp/Baseline/CenterFusion-master/src/lib/../../exp/ddd/centerfusion_ablation_only_ecbam', debug_dir='/root/autodl-tmp/Baseline/CenterFusion-master/src/lib/../../exp/ddd/centerfusion_ablation_only_ecbam/debug', pc_atts=['x', 'y', 'z', 'dyn_prop', 'id', 'rcs', 'vx', 'vy', 'vx_comp', 'vy_comp', 'is_quality_valid', 'ambig_state', 'x_rms', 'y_rms', 'invalid_state', 'pdh0', 'vx_rms', 'vy_rms'], num_img_channels=3, hm_dist_thresh={0: 0, 1: 0, 2: 0, 3: 0, 4: 0, 5: 1, 6: 1, 7: 1, 8: 0, 9: 0}, sigmoid_dep_sec=True, hm_to_box_ratio=0.3, secondary_heads=['velocity', 'nuscenes_att', 'dep_sec', 'rot_sec'], custom_head_convs={'dep_sec': 3, 'rot_sec': 3, 'velocity': 3, 'nuscenes_att': 3}, normalize_depth=True, disable_frustum=False, layers_to_freeze=['base', 'dla_up', 'ida_up'], pc_roi_method='pillars', pc_feat_lvl=['pc_dep', 'pc_vx', 'pc_vz'], frustumExpansionRatio=0.0, sort_det_by_dist=False, pc_feat_channels={'pc_dep': 0, 'pc_vx': 1, 'pc_vz': 2}, output_h=112, output_w=200, output_res=200, heads={'hm': 10, 'reg': 2, 'wh': 2, 'dep': 1, 'rot': 8, 'dim': 3, 'amodel_offset': 2, 'dep_sec': 1, 'rot_sec': 8, 'nuscenes_att': 8, 'velocity': 3}, weights={'hm': 1, 'reg': 1, 'wh': 0.1, 'dep': 1, 'rot': 1, 'dim': 1, 'amodel_offset': 1, 'dep_sec': 1, 'rot_sec': 1, 'nuscenes_att': 1, 'velocity': 1})
+Creating model...
+Using node type: (<class 'model.networks.dla.DeformConv'>, <class 'model.networks.dla.DeformConv'>)
+Warning: No ImageNet pretrain!!
+loaded ../models/centerfusion_e60.pth, epoch 60
+No param cross_modal_fusion.channel_attention.conv.weight.
+No param cross_modal_fusion.channel_attention.conv.bias.
+No param cross_modal_fusion.spatial_attention.conv.weight.
+No param cross_modal_fusion.spatial_attention.conv.bias.
+Setting up train data...
+Dataset version 
+==> initializing mini_train data from /root/autodl-tmp/Baseline/CenterFusion-master/src/lib/../../data/nuscenes/annotations_6sweeps/mini_train.json, 
+ images from /root/autodl-tmp/Baseline/CenterFusion-master/src/lib/../../data/nuscenes ...
+loading annotations into memory...
+Traceback (most recent call last):
+  File "/root/autodl-tmp/Baseline/CenterFusion-master/src/main.py", line 140, in <module>
+    main(opt)
+  File "/root/autodl-tmp/Baseline/CenterFusion-master/src/main.py", line 68, in main
+    Dataset(opt, opt.train_split), batch_size=opt.batch_size, 
+  File "/root/autodl-tmp/Baseline/CenterFusion-master/src/lib/dataset/datasets/nuscenes.py", line 74, in __init__
+    super(nuScenes, self).__init__(opt, split, ann_path, data_dir)
+  File "/root/autodl-tmp/Baseline/CenterFusion-master/src/lib/dataset/generic_dataset.py", line 85, in __init__
+    self.coco = coco.COCO(ann_path)
+  File "/root/miniconda3/lib/python3.10/site-packages/pycocotools/coco.py", line 81, in __init__
+    with open(annotation_file, 'r') as f:
+FileNotFoundError: [Errno 2] No such file or directory: '/root/autodl-tmp/Baseline/CenterFusion-master/src/lib/../../data/nuscenes/annotations_6sweeps/mini_train.json'
+Training finished. Running evaluation...
+fatal: not a git repository (or any parent up to mount point /root)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+Using tensorboardX
+Fix size testing.
+training chunk_sizes: [32]
+input h w: 448 800
+heads {'hm': 10, 'reg': 2, 'wh': 2, 'dep': 1, 'rot': 8, 'dim': 3, 'amodel_offset': 2, 'dep_sec': 1, 'rot_sec': 8, 'nuscenes_att': 8, 'velocity': 3}
+weights {'hm': 1, 'reg': 1, 'wh': 0.1, 'dep': 1, 'rot': 1, 'dim': 1, 'amodel_offset': 1, 'dep_sec': 1, 'rot_sec': 1, 'nuscenes_att': 1, 'velocity': 1}
+head conv {'hm': [256], 'reg': [256], 'wh': [256], 'dep': [256], 'rot': [256], 'dim': [256], 'amodel_offset': [256], 'dep_sec': [256, 256, 256], 'rot_sec': [256, 256, 256], 'nuscenes_att': [256, 256, 256], 'velocity': [256, 256, 256]}
+Namespace(task='ddd', dataset='nuscenes', test_dataset='nuscenes', exp_id='centerfusion_ablation_only_ecbam', eval=False, debug=0, no_pause=False, demo='', load_model='../exp/ddd/centerfusion_ablation_only_ecbam/model_last.pth', resume=False, gpus=[0], num_workers=4, not_cuda_benchmark=False, seed=317, not_set_cuda_env=False, print_iter=0, save_all=False, vis_thresh=0.3, debugger_theme='white', run_dataset_eval=False, save_imgs=[], save_img_suffix='', skip_first=-1, save_video=False, save_framerate=30, resize_video=False, video_h=512, video_w=512, transpose_video=False, show_track_color=False, not_show_bbox=False, not_show_number=False, qualitative=False, tango_color=False, arch='dla_34', dla_node='dcn', head_conv={'hm': [256], 'reg': [256], 'wh': [256], 'dep': [256], 'rot': [256], 'dim': [256], 'amodel_offset': [256], 'dep_sec': [256, 256, 256], 'rot_sec': [256, 256, 256], 'nuscenes_att': [256, 256, 256], 'velocity': [256, 256, 256]}, num_head_conv=1, head_kernel=3, down_ratio=4, num_classes=10, num_resnet_layers=101, backbone='dla34', neck='dlaup', msra_outchannel=256, prior_bias=-4.6, input_res=800, input_h=448, input_w=800, dataset_version='', optim='adam', lr=0.000125, lr_step=[60], save_point=[90], num_epochs=70, batch_size=32, master_batch_size=32, num_iters=-1, val_intervals=10, trainval=False, ltrb=False, ltrb_weight=0.1, reset_hm=False, reuse_hm=False, dense_reg=1, shuffle_train=False, flip_test=True, test_scales=[1.0], nms=False, K=100, not_prefetch_test=False, fix_short=-1, keep_res=False, out_thresh=-1, depth_scale=1, save_results=False, load_results='', use_loaded_results=False, ignore_loaded_cats=[], model_output_list=False, non_block_test=False, vis_gt_bev='', kitti_split='3dop', test_focal_length=-1, not_rand_crop=False, not_max_crop=False, shift=0, scale=0, aug_rot=0, rotate=0, flip=0.5, no_color_aug=False, tracking=False, pre_hm=False, same_aug_pre=False, zero_pre_hm=False, hm_disturb=0, lost_disturb=0, fp_disturb=0, pre_thresh=-1, track_thresh=0.3, new_thresh=0.3, max_frame_dist=3, ltrb_amodal=False, ltrb_amodal_weight=0.1, public_det=False, no_pre_img=False, zero_tracking=False, hungarian=False, max_age=-1, tracking_weight=1, reg_loss='l1', hm_weight=1, off_weight=1, wh_weight=0.1, hp_weight=1, hm_hp_weight=1, amodel_offset_weight=1, dep_weight=1, dep_res_weight=1, dim_weight=1, rot_weight=1, nuscenes_att=True, nuscenes_att_weight=1, velocity=True, velocity_weight=1, custom_dataset_img_path='', custom_dataset_ann_path='', pointcloud=True, train_split='train', val_split='mini_val', max_pc=1000, r_a=250, r_b=5, img_format='jpg', max_pc_dist=100.0, freeze_backbone=False, radar_sweeps=6, warm_start_weights=False, pc_z_offset=0, eval_n_plots=0, eval_render_curves=False, hm_transparency=0.7, iou_thresh=0, pillar_dims=[1.5, 0.2, 0.2], show_velocity=False, skip_cbam=False, gpus_str='0', pre_img=False, fix_res=True, pad=31, num_stacks=1, chunk_sizes=[32], root_dir='/root/autodl-tmp/Baseline/CenterFusion-master/src/lib/../..', data_dir='/root/autodl-tmp/Baseline/CenterFusion-master/src/lib/../../data', exp_dir='/root/autodl-tmp/Baseline/CenterFusion-master/src/lib/../../exp/ddd', save_dir='/root/autodl-tmp/Baseline/CenterFusion-master/src/lib/../../exp/ddd/centerfusion_ablation_only_ecbam', debug_dir='/root/autodl-tmp/Baseline/CenterFusion-master/src/lib/../../exp/ddd/centerfusion_ablation_only_ecbam/debug', pc_atts=['x', 'y', 'z', 'dyn_prop', 'id', 'rcs', 'vx', 'vy', 'vx_comp', 'vy_comp', 'is_quality_valid', 'ambig_state', 'x_rms', 'y_rms', 'invalid_state', 'pdh0', 'vx_rms', 'vy_rms'], num_img_channels=3, hm_dist_thresh={0: 0, 1: 0, 2: 0, 3: 0, 4: 0, 5: 1, 6: 1, 7: 1, 8: 0, 9: 0}, sigmoid_dep_sec=True, hm_to_box_ratio=0.3, secondary_heads=['velocity', 'nuscenes_att', 'dep_sec', 'rot_sec'], custom_head_convs={'dep_sec': 3, 'rot_sec': 3, 'velocity': 3, 'nuscenes_att': 3}, normalize_depth=True, disable_frustum=False, layers_to_freeze=['base', 'dla_up', 'ida_up'], pc_roi_method='pillars', pc_feat_lvl=['pc_dep', 'pc_vx', 'pc_vz'], frustumExpansionRatio=0.0, sort_det_by_dist=False, pc_feat_channels={'pc_dep': 0, 'pc_vx': 1, 'pc_vz': 2}, output_h=112, output_w=200, output_res=200, heads={'hm': 10, 'reg': 2, 'wh': 2, 'dep': 1, 'rot': 8, 'dim': 3, 'amodel_offset': 2, 'dep_sec': 1, 'rot_sec': 8, 'nuscenes_att': 8, 'velocity': 3}, weights={'hm': 1, 'reg': 1, 'wh': 0.1, 'dep': 1, 'rot': 1, 'dim': 1, 'amodel_offset': 1, 'dep_sec': 1, 'rot_sec': 1, 'nuscenes_att': 1, 'velocity': 1})
+Dataset version 
+==> initializing mini_val data from /root/autodl-tmp/Baseline/CenterFusion-master/src/lib/../../data/nuscenes/annotations_6sweeps/mini_val.json, 
+ images from /root/autodl-tmp/Baseline/CenterFusion-master/src/lib/../../data/nuscenes ...
+loading annotations into memory...
+Done (t=12.14s)
+creating index...
+index created!
+Loaded mini_val 20256 samples
+Creating model...
+Using node type: (<class 'model.networks.dla.DeformConv'>, <class 'model.networks.dla.DeformConv'>)
+Warning: No ImageNet pretrain!!
+Traceback (most recent call last):
+  File "/root/autodl-tmp/Baseline/CenterFusion-master/src/test.py", line 215, in <module>
+    prefetch_test(opt)
+  File "/root/autodl-tmp/Baseline/CenterFusion-master/src/test.py", line 79, in prefetch_test
+    detector = Detector(opt)
+  File "/root/autodl-tmp/Baseline/CenterFusion-master/src/lib/detector.py", line 35, in __init__
+    self.model = load_model(self.model, opt.load_model, opt)
+  File "/root/autodl-tmp/Baseline/CenterFusion-master/src/lib/model/model.py", line 33, in load_model
+    checkpoint = torch.load(model_path, map_location=lambda storage, loc: storage)
+  File "/root/miniconda3/lib/python3.10/site-packages/torch/serialization.py", line 986, in load
+    with _open_file_like(f, 'rb') as opened_file:
+  File "/root/miniconda3/lib/python3.10/site-packages/torch/serialization.py", line 435, in _open_file_like
+    return _open_file(name_or_buffer, mode)
+  File "/root/miniconda3/lib/python3.10/site-packages/torch/serialization.py", line 416, in __init__
+    super().__init__(open(name, mode))
+FileNotFoundError: [Errno 2] No such file or directory: '../exp/ddd/centerfusion_ablation_only_ecbam/model_last.pth'
+Inference finished. Calculating metrics...
+Reading results from exp/ddd/centerfusion_ablation_only_ecbam/results_nuscenes_det_mini_val.json...
+Traceback (most recent call last):
+  File "/root/autodl-tmp/Baseline/CenterFusion-master/final_eval.py", line 21, in <module>
+    with open(RESULT_PATH) as f:
+FileNotFoundError: [Errno 2] No such file or directory: 'exp/ddd/centerfusion_ablation_only_ecbam/results_nuscenes_det_mini_val.json'

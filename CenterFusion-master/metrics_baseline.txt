@@ -1,0 +1,47 @@
+Reading results from exp/ddd/baseline_fusion_6sweeps/results_nuscenes_det_mini_val.json...
+Total prediction samples: 3376
+Monkey patching complete.
+Initializing NuScenes v1.0-trainval...
+Starting evaluation... Output dir: exp/ddd/baseline_fusion_6sweeps/eval_output
+Initializing nuScenes detection evaluation
+Loaded results from exp/ddd/baseline_fusion_6sweeps/results_nuscenes_det_mini_val.json. Found detections for 3376 samples.
+[Custom] Loading GT for 3376 samples matching predictions...
+[Custom] Loaded unique samples: 3376
+Filtering predictions
+=> Original number of boxes: 1688000
+=> After distance based filtering: 1105912
+=> After LIDAR and RADAR points based filtering: 1105912
+=> After bike rack filtering: 1105416
+Filtering ground truth annotations
+=> Original number of boxes: 106006
+=> After distance based filtering: 77413
+=> After LIDAR and RADAR points based filtering: 77413
+=> After bike rack filtering: 77218
+Accumulating metric data...
+Calculating metrics...
+Saving metrics to: exp/ddd/baseline_fusion_6sweeps/eval_output
+mAP: 0.3868
+mATE: 0.6725
+mASE: 0.2277
+mAOE: 0.4251
+mAVE: 0.5217
+mAAE: 0.0855
+NDS: 0.5002
+Eval time: 113.6s
+
+Per-class results:
+Object Class        	AP    	ATE   	ASE   	AOE   	AVE   	AAE   
+car                 	0.440 	0.587 	0.144 	0.100 	0.552 	0.079 
+truck               	0.334 	0.764 	0.193 	0.179 	0.355 	0.155 
+bus                 	0.394 	0.783 	0.165 	0.160 	0.796 	0.097 
+trailer             	0.334 	0.796 	0.168 	0.466 	0.584 	0.085 
+construction_vehicle	0.245 	0.956 	0.351 	0.968 	0.126 	0.128 
+pedestrian          	0.414 	0.605 	0.273 	0.622 	0.560 	0.110 
+motorcycle          	0.377 	0.705 	0.219 	0.582 	0.633 	0.019 
+bicycle             	0.221 	0.742 	0.259 	0.639 	0.567 	0.011 
+traffic_cone        	0.627 	0.372 	0.279 	nan   	nan   	nan   
+barrier             	0.483 	0.413 	0.225 	0.110 	nan   	nan   
+
+==================================================
+EVALUATION RESULTS
+==================================================
